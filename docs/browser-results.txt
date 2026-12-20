@@ -1,0 +1,11 @@
+1440 charts, layout, movers, watchlist, screener and CSV OK
+1440 filings, PDF, scenarios, benchmarks, model folds and news OK
+1440 authentication, ledger, heatmap, stress and user watchlist OK
+1440 research engine Qwen · local · evidence selection · 18 Dec 2026
+768 charts, layout, movers, watchlist, screener and CSV OK
+768 filings, PDF, scenarios, benchmarks, model folds and news OK
+768 authentication, ledger, heatmap, stress and user watchlist OK
+390 charts, layout, movers, watchlist, screener and CSV OK
+390 filings, PDF, scenarios, benchmarks, model folds and news OK
+390 authentication, ledger, heatmap, stress and user watchlist OK
+390 research engine Qwen · local · evidence selection · 18 Dec 2026

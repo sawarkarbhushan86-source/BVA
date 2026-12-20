@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Bharat Value AI · Indian equity research</title>
+    <link rel="icon" href="/static/mark.svg" />
+    <link
+      rel="preload"
+      href="/static/inter.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="stylesheet" href="/static/terminal.css" />
+    <script defer src="/static/icons.js"></script>
+    <script defer src="/static/charts.min.js"></script>
+    <script defer src="/static/app.js"></script>
+    <script defer src="/static/compare.js"></script>
+    <script defer src="/static/terminal.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <div class="shell head">
+        <a class="brand" href="#dashboard"
+          ><img src="/static/mark.svg" alt="" width="35" height="35" /><span
+            >Bharat Value <span>AI</span></span
+          ></a
+        >
+        <nav aria-label="Main navigation"></nav>
+        <div class="headActions">
+          <button
+            id="search"
+            data-action="search"
+            aria-label="Search stocks"
+          ></button>
+          <button
+            class="tool"
+            id="theme"
+            aria-label="Switch theme"
+            title="Switch theme"
+          ></button>
+          <button
+            class="tool"
+            id="person"
+            aria-label="Account"
+            title="Account"
+          ></button>
+          <button class="primary" id="askNav" data-action="chat"></button>
+        </div>
+      </div>
+    </header>
+    <main class="shell" id="page">
+      <div class="loading">Loading market data…</div>
+    </main>
+    <footer class="shell">
+      <span
+        >For research only. Experimental scores are not investment advice.</span
+      >
+      <div>
+        <a href="#method">Methodology</a
+        ><a href="/docs" target="_blank" rel="noopener">API docs</a
+        ><a href="/download" download>Download project</a>
+      </div>
+    </footer>
+    <dialog id="modal"></dialog>
+    <div role="status" id="toast"></div>
+  </body>
+</html>

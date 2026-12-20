@@ -1,0 +1,5 @@
+-r requirements.txt
+onnxruntime>=1.21,<2
+tokenizers==0.22.2
+llama-cpp-python==0.3.16
+PyMuPDF>=1.25,<2

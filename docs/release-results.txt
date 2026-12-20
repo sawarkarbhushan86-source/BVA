@@ -1,0 +1,10 @@
+Validated 500 companies and PDF reports
+Ten annual periods 414
+Quarterly results 498
+Shareholdings 497
+Unique linked stories 3127
+Classified stories 3127
+Observable impacts 2028
+PDF passages 2115
+Daily bars 245404
+Predictions by horizon {'7': 498, '30': 498, '90': 498}
